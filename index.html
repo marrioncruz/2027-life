@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2027 · Zlanner and Zyllabus</title><meta name="robots" content="noindex">
+<script>/* old course load links (like #courses or #year) go straight to Zyllabus */
+if(location.hash&&location.hash.length>1)location.replace('https://marrioncruz.github.io/zyllabus/'+location.hash);</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@700&family=Instrument+Sans:wght@400;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F4EEDF,#12142A);--ink:light-dark(#1C1A17,#F1E9D8);--soft:light-dark(#ebe3cf,#1b1e38);--muted:light-dark(#5b5549,#b9b2a3);--link:light-dark(#2340C8,#8C9BFF);--sun:#FFD84C;--pop:cubic-bezier(.3,1.4,.5,1)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Instrument Sans",system-ui,sans-serif}
+main{max-width:980px;margin:0 auto;padding:48px 20px}
+h1{font:700 clamp(34px,6vw,56px)/1.05 "Instrument Sans",sans-serif;margin:0 0 10px}h1 span{font-family:"Grenze Gotisch",serif}
+p.lede{max-width:60ch;margin:0 0 28px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+a.card{display:block;text-decoration:none;color:var(--ink);background:var(--soft);border-radius:16px;padding:22px;border-top:8px solid var(--c);transition:transform .3s var(--pop);animation:rise .6s cubic-bezier(.2,.8,.2,1) both}
+a.card:nth-child(2){animation-delay:.12s}
+a.card:hover{transform:translateY(-4px) rotate(-.4deg)}
+a.card b{font:700 40px/1 "Grenze Gotisch",serif;display:block;margin:10px 0 6px}
+a.card small{font:700 13px "Space Mono",monospace;color:var(--muted)}
+a.card svg{transition:transform .8s var(--pop)}a.card:hover svg{transform:rotate(90deg)}
+.go{display:inline-block;margin-top:12px;color:var(--link);font-weight:600}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body><main>
+<h1>Your <span>2027</span> life suite</h1>
+<p class="lede">Zlanner is your planner: goals, outcomes and the steps that get you there. Zyllabus is your course load, optional and at your own pace.</p>
+<div class="cards">
+<a class="card" style="--c:#FFD84C" href="https://marrioncruz.github.io/zlanner/#front"><svg width="40" height="40" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"/><circle cx="18" cy="18" r="7" fill="#FFD84C" stroke="#1C1A17" stroke-width="1.5"/><circle cx="31" cy="11" r="2.5" fill="currentColor"/></svg><b>Zlanner</b><small>The plan · required</small><p>Fifteen 2027 goals, each with an outcome, four milestones and a step every month, plus the road to 2029 and 2031.</p><span class="go">Open Zlanner</span></a>
+<a class="card" style="--c:#2340C8" href="https://marrioncruz.github.io/zyllabus/#front"><svg width="40" height="40" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"/><rect x="11" y="11" width="14" height="14" rx="3" fill="#FFD84C" stroke="#1C1A17" stroke-width="1.5" transform="rotate(45 18 18)"/><circle cx="31" cy="11" r="2.5" fill="currentColor"/></svg><b>Zyllabus</b><small>The courses · optional</small><p>Nine courses that turn what you love into skills, with a project at the end of each.</p><span class="go">Open Zyllabus</span></a>
+</div></main></body></html>
