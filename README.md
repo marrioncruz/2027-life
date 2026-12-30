@@ -1,12 +1,12 @@
-# 2027 life suite
+# life Z-uite
 
-This address points to the four apps in the Z suite by Studio Constellation:
+The life Z-uite by Studio Constellation: four apps, one plan.
 
-- Zlanner, your planner: https://marrioncruz.github.io/zlanner/
-- Zyllabus, your courses: https://marrioncruz.github.io/zyllabus/
-- busineZz, your businesses: https://marrioncruz.github.io/businezz/
-- reZume, your portfolio: https://marrioncruz.github.io/2027-life/rezume/
+- Zlanner, the plan: https://marrioncruz.github.io/zlanner/
+- Zyllabus, the courses: https://marrioncruz.github.io/zyllabus/
+- busineZz, the business: https://marrioncruz.github.io/businezz/
+- reZume, the work: a portfolio builder at https://marrioncruz.github.io/2027-life/rezume/build/, with Marrion's own portfolio at https://marrioncruz.github.io/2027-life/rezume/
+
+reZume's builder is two files: build/index.html (the editor) and build/site.html (the portfolio template it fills in and downloads).
 
 Old links still work: /2027-life/lifeplan/ forwards to Zlanner, and old course load links (like #courses) forward to Zyllabus.
-
-The old portfolio link, https://marrioncruz.github.io/portfolio/, forwards to reZume.

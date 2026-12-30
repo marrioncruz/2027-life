@@ -1,33 +1,164 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>2027 · Zlanner, Zyllabus, busineZz and reZume</title><meta name="robots" content="noindex">
+<title>Your 2027 life Z-uite · Studio Constellation</title><meta name="claude:search" content="The life Z-uite home page by Studio Constellation: four apps, Zlanner, Zyllabus, busineZz and reZume, orbiting the studio mark, with a tile for each app. Cream, ink and sunflower, with a gothic display face and mono labels.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F4EEDF">
+<link rel="icon" type="image/png" href="rezume/assets/favicon.png">
 <script>/* old course load links (like #courses or #year) go straight to Zyllabus */
-if(location.hash&&location.hash.length>1)location.replace('https://marrioncruz.github.io/zyllabus/'+location.hash);</script>
+if(location.hash&&location.hash.length>1&&!/^#(apps|top)$/.test(location.hash))location.replace('https://marrioncruz.github.io/zyllabus/'+location.hash);</script>
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&display=swap">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@700&family=Instrument+Sans:wght@400;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#F4EEDF,#12142A);--ink:light-dark(#1C1A17,#F1E9D8);--soft:light-dark(#ebe3cf,#1b1e38);--muted:light-dark(#5b5549,#b9b2a3);--link:light-dark(#2340C8,#8C9BFF);--sun:#FFD84C;--pop:cubic-bezier(.3,1.4,.5,1)}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Instrument Sans",system-ui,sans-serif}
-main{max-width:980px;margin:0 auto;padding:48px 20px}
-h1{font:700 clamp(34px,6vw,56px)/1.05 "Instrument Sans",sans-serif;margin:0 0 10px}h1 span{font-family:"Grenze Gotisch",serif}
-p.lede{max-width:60ch;margin:0 0 28px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px}
-footer{margin-top:32px;font:13px "Space Mono",monospace;color:var(--muted)}
-a.card{display:block;text-decoration:none;color:var(--ink);background:var(--soft);border-radius:16px;padding:22px;border-top:8px solid var(--c);transition:transform .3s var(--pop);animation:rise .6s cubic-bezier(.2,.8,.2,1) both}
-a.card:nth-child(2){animation-delay:.12s}a.card:nth-child(3){animation-delay:.24s}a.card:nth-child(4){animation-delay:.36s}
-a.card:hover{transform:translateY(-4px) rotate(-.4deg)}
-a.card b{font:700 40px/1 "Grenze Gotisch",serif;display:block;margin:10px 0 6px}
-a.card small{font:700 13px "Space Mono",monospace;color:var(--muted)}
-a.card svg{transition:transform .8s var(--pop)}a.card:hover svg{transform:rotate(90deg)}
-.go{display:inline-block;margin-top:12px;color:var(--link);font-weight:600}
-@keyframes rise{from{opacity:0;transform:translateY(14px)}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-</style></head><body><main>
-<h1>Your <span>2027</span> life suite</h1>
-<p class="lede">Zlanner is your planner: goals, outcomes and the steps that get you there. Zyllabus is your course load, optional and at your own pace. busineZz is the business side: each business you start, onboarded step by step from first idea to open books. reZume is your work, shown as a constellation, to share with your resume.</p>
-<div class="cards">
-<a class="card" style="--c:#FFD84C" href="https://marrioncruz.github.io/zlanner/#front"><svg width="40" height="40" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"/><circle cx="18" cy="18" r="7" fill="#FFD84C" stroke="#1C1A17" stroke-width="1.5"/><circle cx="31" cy="11" r="2.5" fill="currentColor"/></svg><b>Zlanner</b><small>The plan · required</small><p>Fifteen 2027 goals, each with an outcome, four milestones and a step every month, plus the road to 2029 and 2031.</p><span class="go">Open Zlanner</span></a>
-<a class="card" style="--c:#2340C8" href="https://marrioncruz.github.io/zyllabus/#front"><svg width="40" height="40" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"/><rect x="11" y="11" width="14" height="14" rx="3" fill="#FFD84C" stroke="#1C1A17" stroke-width="1.5" transform="rotate(45 18 18)"/><circle cx="31" cy="11" r="2.5" fill="currentColor"/></svg><b>Zyllabus</b><small>The courses · optional</small><p>Nine courses that turn what you love into skills, with a project at the end of each.</p><span class="go">Open Zyllabus</span></a>
-<a class="card" style="--c:#D93A22" href="https://marrioncruz.github.io/businezz/#front"><svg width="40" height="40" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"/><rect x="10" y="10" width="16" height="16" rx="3" fill="#FFD84C" stroke="#1C1A17" stroke-width="1.5"/><path d="M14 14h8l-8 8h8" fill="none" stroke="#1C1A17" stroke-width="1.8" stroke-linejoin="round"/><circle cx="31" cy="11" r="2.5" fill="currentColor"/></svg><b>busineZz</b><small>The business · your pace</small><p>Your business outcomes for 2027, 2029 and 2031, and each business onboarded in eight steps, from idea to launch.</p><span class="go">Open busineZz</span></a>
-<a class="card" style="--c:#D4E0BA" href="https://marrioncruz.github.io/2027-life/rezume/"><svg width="40" height="40" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"/><path d="M18 9l2.6 5.6 6 .7-4.5 4.1 1.2 6-5.3-3-5.3 3 1.2-6-4.5-4.1 6-.7z" fill="#FFD84C" stroke="#1C1A17" stroke-width="1.5" stroke-linejoin="round"/><circle cx="31" cy="11" r="2.5" fill="currentColor"/></svg><b>reZume</b><small>The work · to share</small><p>Your reporting, apps, games and design as a constellation, with published pieces linked, made to send with your resume.</p><span class="go">Open reZume</span></a>
-</div><footer>The Z suite by Studio Constellation</footer></main></body></html>
+:root{color-scheme:light dark;
+--bg:light-dark(#F4EEDF,#12142A);--ink:light-dark(#1C1A17,#F1E9D8);--panel:light-dark(#D4E0BA,#2A3326);
+--sun:#FFD84C;--link:light-dark(#2340C8,#8C9BFF);--onlink:light-dark(#fff,#12142A);--path:light-dark(#D93A22,#FF6A4D);
+--soft:light-dark(#e9e1cd,#1b1e38);--mute:light-dark(#5b564c,#b9b2a3);
+--pop:cubic-bezier(.3,1.4,.5,1);--rise:cubic-bezier(.2,.8,.2,1);
+--disp:"Grenze Gotisch",Georgia,serif;--body:"General Sans","Instrument Sans",system-ui,sans-serif;--mono:"Space Mono",ui-monospace,monospace}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--body);overflow-x:clip}
+a{color:var(--link)}button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.mono{font-family:var(--mono);font-size:13px}
+/* top bar, as in Zyllabus, busineZz and reZume */
+.top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:2px solid var(--ink)}
+.top .wrap{display:flex;align-items:center;gap:12px;min-height:64px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;margin-inline-end:auto;text-decoration:none;color:var(--ink)}
+.brand img{width:48px;height:48px;display:block}
+.brand b{font:700 28px/1 var(--disp)}.brand span{font:13px var(--mono)}
+nav.tabs{display:flex;gap:4px;overflow-x:auto}
+nav.tabs a{flex:none;text-decoration:none;color:var(--ink);padding:10px 14px;border-radius:999px;font-weight:600;font-size:15px;min-height:44px;display:flex;align-items:center;transition:background .2s}
+nav.tabs a:hover{background:var(--panel)}
+.theme{border:2px solid var(--ink);background:none;border-radius:999px;width:44px;height:44px;cursor:pointer;display:grid;place-items:center}
+.theme svg{transition:transform .6s var(--pop)}.theme:hover svg{transform:rotate(180deg)}
+.lg-night{display:none!important}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .lg-day{display:none!important}:root:not([data-theme=light]) .lg-night{display:block!important}}
+:root[data-theme=dark] .lg-day{display:none!important}:root[data-theme=dark] .lg-night{display:block!important}
+/* hero: the suite as a constellation */
+.hero{border-bottom:2px solid var(--ink)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:24px;align-items:center;padding-block:32px}
+h1{font:700 clamp(46px,7.4vw,92px)/.95 var(--disp);margin:0;letter-spacing:.5px}
+h1 .sub{display:block;font:700 clamp(15px,1.6vw,18px)/1.3 var(--mono);letter-spacing:0;margin-bottom:10px;color:var(--path)}
+.wig span{display:inline-block}.wig .wd{white-space:nowrap}
+.wig.go span{animation:wig .7s var(--pop) both;animation-delay:calc(var(--i)*40ms)}
+@keyframes wig{0%{transform:translateY(.25em) rotate(-8deg);opacity:0}60%{transform:translateY(-.06em) rotate(4deg);opacity:1}100%{transform:none}}
+.lede{font-size:18px;max-width:34em;margin:16px 0 20px}
+.legend{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--ink)}
+.legend a{color:var(--ink);text-decoration:none;padding:10px 8px 8px 0;border-bottom:1px solid var(--ink)}
+.legend b{display:block;font:700 22px/1.1 var(--disp)}.legend span{font:12px var(--mono);color:var(--mute)}
+.legend a:hover b{color:var(--path)}
+.sky{width:100%;aspect-ratio:1;max-height:68vh;margin-inline:auto}
+.sky svg{width:100%;height:100%;overflow:visible}
+.lk{fill:none;stroke:var(--path);stroke-width:2.4;stroke-linecap:round;stroke-dasharray:8 9;stroke-dashoffset:300;animation:draw 2s var(--rise) .5s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.orbit{fill:none;stroke:var(--ink);stroke-width:1.5;stroke-dasharray:3 6;opacity:.45}
+.planet{cursor:pointer;animation:pop .9s var(--pop) both;animation-delay:calc(.9s + var(--i)*.15s);transform-box:fill-box;transform-origin:center}
+.planet .ball{transition:transform .5s var(--pop);transform-box:fill-box;transform-origin:center}
+.planet:hover .ball,.planet:focus .ball{transform:scale(1.12) rotate(12deg)}
+.planet text{font:700 26px var(--disp);fill:var(--ink)}.planet .tag{font:700 11px var(--mono);fill:var(--mute)}
+@keyframes pop{from{opacity:0;transform:scale(.4)}}
+.logo{transform-origin:300px 300px;animation:lgpop 1.1s var(--pop) both}
+@keyframes lgpop{from{opacity:0;transform:scale(.82)}}
+.spin{animation:spin 60s linear infinite;transform-origin:300px 300px}@keyframes spin{to{transform:rotate(360deg)}}
+.tw{animation:tw 2.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes tw{50%{transform:scale(.55);opacity:.5}}
+/* app tiles */
+section.band{padding:56px 0;border-bottom:2px solid var(--ink);background:var(--soft)}
+.head{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.head h2{font:700 clamp(36px,5.5vw,52px)/1 var(--disp);margin:0}
+.head p{margin:6px 0 0;max-width:38em;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px}
+.tile{border:2px solid var(--ink);border-radius:16px;background:var(--bg);display:flex;flex-direction:column;overflow:hidden;transition:transform .25s var(--rise),box-shadow .25s;opacity:0;transform:translateY(16px)}
+.tile.in{animation:rise .6s var(--rise) forwards;animation-delay:calc(var(--i)*120ms)}
+@keyframes rise{to{opacity:1;transform:none}}
+.tile:hover,.tile:focus-within{transform:translateY(-4px);box-shadow:6px 6px 0 var(--ink)}
+.tile .bar{display:flex;align-items:center;gap:8px;padding:8px 12px;border-bottom:2px solid var(--ink);font:700 12px var(--mono)}
+.tile .bar i{width:10px;height:10px;border-radius:50%;background:var(--c);border:1.5px solid var(--ink);flex:none}
+.tile .bar em{margin-inline-start:auto;font-style:normal;font-weight:400;opacity:.8}
+.tile .pv{background:var(--panel);aspect-ratio:5/3;border-bottom:2px solid var(--ink)}
+.tile .pv svg{display:block;width:100%;height:100%}
+.tile .body{padding:14px 16px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.tile h3{font:700 40px/1 var(--disp);margin:0;display:flex;align-items:center;gap:10px}
+.tile p{margin:0;color:var(--mute);font-size:15px}
+.tile .go{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.btn{border:2px solid var(--ink);background:var(--bg);color:var(--ink);border-radius:10px;padding:9px 14px;min-height:44px;font-weight:600;text-decoration:none;display:inline-flex;align-items:center;transition:transform .2s}
+.btn.primary{background:var(--link);border-color:var(--link);color:var(--onlink)}
+.btn:hover{transform:translateY(-2px)}
+/* preview motions */
+.pv *{transform-box:fill-box}
+.play .a-grow{animation:grow .9s var(--rise) both;animation-delay:calc(var(--d)*90ms);transform-origin:left center}@keyframes grow{from{transform:scaleX(0)}}
+.play .a-pop{animation:popin .6s var(--pop) both;animation-delay:calc(var(--d)*90ms);transform-origin:center}@keyframes popin{from{transform:scale(0)}}
+.play .a-fill{animation:fillc .5s ease both;animation-delay:calc(var(--d)*45ms)}@keyframes fillc{from{fill:transparent}}
+.play .a-slide{animation:slide 2.6s ease-in-out infinite alternate}@keyframes slide{0%,15%{transform:translateX(0)}85%,100%{transform:translateX(var(--to))}}
+.play .a-draw{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:draw 1.4s var(--rise) forwards;animation-delay:calc(var(--d)*100ms)}
+.f-ink{fill:var(--ink)}.f-bg{fill:var(--bg)}.f-sun{fill:var(--sun)}.f-path{fill:var(--path)}.f-link{fill:var(--link)}.s-ink{stroke:var(--ink);fill:none}.s-path{stroke:var(--path);fill:none}
+footer{padding:36px 0 48px}
+footer .wrap{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+footer img{width:56px;height:56px}
+footer b{font:700 24px/1 var(--disp)}
+@media (max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}nav.tabs{display:none}.legend{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.tile{opacity:1;transform:none}.lk{stroke-dashoffset:0}}
+</style></head><body>
+<header class="top"><div class="wrap">
+ <a class="brand" href="#top"><img class="lg-day" src="rezume/assets/sc-mark.png" alt="" width="48" height="48"><img class="lg-night" src="rezume/assets/sc-mark-light.png" alt="" width="48" height="48"><span><b>life Z-uite</b><br>by Studio Constellation</span></a>
+ <nav class="tabs" aria-label="Apps"><a href="https://marrioncruz.github.io/zlanner/#front">Zlanner</a><a href="https://marrioncruz.github.io/zyllabus/#front">Zyllabus</a><a href="https://marrioncruz.github.io/businezz/#front">busineZz</a><a href="rezume/">reZume</a></nav>
+ <button class="theme" id="theme" type="button" aria-label="Switch light or dark"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+</div></header>
+<main id="top">
+<section class="hero"><div class="wrap">
+ <div>
+  <h1 class="wig-wrap"><span class="sub">2027 · four apps, one plan</span><span class="wig">Your life Z-uite</span></h1>
+  <p class="lede">Zlanner plans the year. Zyllabus turns what you love into courses. busineZz takes a business from idea to open books. reZume builds a portfolio worth sending.</p>
+  <div class="legend">
+   <a href="#apps"><b>Zlanner</b><span>the plan</span></a><a href="#apps"><b>Zyllabus</b><span>the courses</span></a><a href="#apps"><b>busineZz</b><span>the business</span></a><a href="#apps"><b>reZume</b><span>the work</span></a>
+  </div>
+ </div>
+ <div class="sky"><svg viewBox="0 0 600 600" id="sky" role="img" aria-label="The four life Z-uite apps orbiting the Studio Constellation mark"></svg></div>
+</div></section>
+<section class="band" id="apps"><div class="wrap">
+ <div class="head"><div><h2 class="wig">The apps</h2><p>Zlanner is required. Zyllabus is optional, at your own pace. busineZz and reZume move when you do.</p></div></div>
+ <div class="grid" id="grid"></div>
+</div></section>
+</main>
+<footer><div class="wrap"><img class="lg-day" src="rezume/assets/sc-mark.png" alt="" width="56" height="56"><img class="lg-night" src="rezume/assets/sc-mark-light.png" alt="" width="56" height="56"><b>The life Z-uite by Studio Constellation</b></div></footer>
+<script>
+const $=id=>document.getElementById(id);
+const MARK={
+ zlanner:`<circle cx="18" cy="18" r="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"/><circle cx="18" cy="18" r="7" fill="#FFD84C" stroke="#1C1A17" stroke-width="1.5"/><circle cx="31" cy="11" r="2.5" fill="currentColor"/>`,
+ zyllabus:`<circle cx="18" cy="18" r="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"/><rect x="11" y="11" width="14" height="14" rx="3" fill="#FFD84C" stroke="#1C1A17" stroke-width="1.5" transform="rotate(45 18 18)"/><circle cx="31" cy="11" r="2.5" fill="currentColor"/>`,
+ businezz:`<circle cx="18" cy="18" r="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"/><rect x="10" y="10" width="16" height="16" rx="3" fill="#FFD84C" stroke="#1C1A17" stroke-width="1.5"/><path d="M14 14h8l-8 8h8" fill="none" stroke="#1C1A17" stroke-width="1.8" stroke-linejoin="round"/><circle cx="31" cy="11" r="2.5" fill="currentColor"/>`,
+ rezume:`<circle cx="18" cy="18" r="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"/><path d="M18 9l2.6 5.6 6 .7-4.5 4.1 1.2 6-5.3-3-5.3 3 1.2-6-4.5-4.1 6-.7z" fill="#FFD84C" stroke="#1C1A17" stroke-width="1.5" stroke-linejoin="round"/><circle cx="31" cy="11" r="2.5" fill="currentColor"/>`};
+const APPS=[
+ {k:"zlanner",n:"Zlanner",tag:"The plan",when:"required",c:"#FFD84C",url:"https://marrioncruz.github.io/zlanner/#front",open:"Open Zlanner",pv:"planner",x:"Fifteen 2027 goals, each with an outcome, four milestones and a step every month, plus the road to 2029 and 2031."},
+ {k:"zyllabus",n:"Zyllabus",tag:"The courses",when:"optional",c:"#2340C8",url:"https://marrioncruz.github.io/zyllabus/#front",open:"Open Zyllabus",pv:"course",x:"Nine courses that turn what you love into skills, with a project at the end of each."},
+ {k:"businezz",n:"busineZz",tag:"The business",when:"your pace",c:"#D93A22",url:"https://marrioncruz.github.io/businezz/#front",open:"Open busineZz",pv:"kanban",x:"Business outcomes for 2027, 2029 and 2031, and each business onboarded in eight steps, from idea to launch."},
+ {k:"rezume",n:"reZume",tag:"The work",when:"to share",c:"#D4E0BA",url:"rezume/build/",open:"Build a portfolio",pv:"stars",x:"A portfolio builder: add the work, pick a look, and get a constellation portfolio ready to put online. Marrion's is the first one.",more:["rezume/","See Marrion's"]}];
+const hash=s=>{let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(0),16777619);return h>>>0};
+const rnd=seed=>()=>((seed=Math.imul(seed^seed>>>15,seed|1)+0x6D2B79F5|0)>>>0)%10000/10000;
+function pv(kind){const r=rnd(hash(kind));let g="";
+ if(kind==="planner")for(let a=0;a<4;a++)for(let c=0;c<7;c++){const v=r();g+=`<rect x="${14+c*25}" y="${16+a*24}" width="21" height="20" rx="4" class="${v>.72?"f-sun":v>.45?"f-path":"f-bg"} ${v>.45?"a-fill":""}" stroke="currentColor" stroke-width="1.2" style="--d:${a*7+c};color:var(--ink)"/>`}
+ if(kind==="course")for(let i=0;i<4;i++){const y=18+i*24,w=40+r()*110;g+=`<rect x="16" y="${y}" width="168" height="12" rx="6" class="f-bg" stroke="currentColor" style="color:var(--ink)"/><rect x="16" y="${y}" width="${w|0}" height="12" rx="6" class="${i==1?"f-path":"f-sun"} a-grow" style="--d:${i}"/>`}
+ if(kind==="kanban"){for(let c=0;c<3;c++){g+=`<rect x="${10+c*62}" y="10" width="56" height="100" rx="6" class="f-bg" stroke="currentColor" style="color:var(--ink)"/>`;for(let i=0;i<3-c;i++)g+=`<rect x="${16+c*62}" y="${32+i*24}" width="44" height="18" rx="4" class="f-ink a-pop" opacity=".8" style="--d:${c*3+i}"/>`}g+=`<rect x="16" y="16" width="44" height="12" rx="3" class="f-path a-slide" style="--to:124px"/>`}
+ if(kind==="stars"){const p=[[40,80],[70,40],[108,62],[140,28],[168,70],[120,96]];g+=`<path d="M${p.map(q=>q.join(" ")).join(" L")}" class="s-path a-draw" stroke-width="2.4" style="--len:420;--d:2"/>`;p.forEach((q,i)=>g+=`<path d="M${q[0]} ${q[1]-9}l2.5 6.5 6.5 2.5-6.5 2.5-2.5 6.5-2.5-6.5-6.5-2.5 6.5-2.5z" class="${i==3?"f-path":"f-sun"} a-pop" stroke="currentColor" stroke-width="1.4" style="--d:${i};color:var(--ink)"/>`)}
+ return `<svg viewBox="0 0 200 120" aria-hidden="true">${g}</svg>`}
+$("grid").innerHTML=APPS.map((a,i)=>`<article class="tile" style="--c:${a.c};--i:${i}"><div class="bar"><i></i>${a.tag}<em>${a.when}</em></div><div class="pv">${pv(a.pv)}</div><div class="body"><h3><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">${MARK[a.k]}</svg>${a.n}</h3><p>${a.x}</p><div class="go"><a class="btn primary" href="${a.url}">${a.open}</a>${a.more?`<a class="btn" href="${a.more[0]}">${a.more[1]}</a>`:""}</div></div></article>`).join("");
+/* sky: the four apps orbit the studio mark */
+(function(){const C=300;let h=`<g class="spin"><circle cx="300" cy="300" r="205" class="orbit"/></g>`;
+ [[70,90],[530,110],[60,520],[540,500],[300,30],[300,575]].forEach(([x,y],i)=>h+=`<path d="M${x} ${y-10}l2.7 7.3 7.3 2.7-7.3 2.7-2.7 7.3-2.7-7.3-7.3-2.7 7.3-2.7z" class="f-ink tw" style="animation-delay:${i*.45}s"/>`);
+ const pts=APPS.map((a,i)=>{const t=(-135+i*90)*Math.PI/180;return[C+205*Math.cos(t),C+205*Math.sin(t)]});
+ h+=`<path class="lk" d="M${pts.map(p=>p.map(v=>v.toFixed(1)).join(" ")).join(" L")} Z"/>`;
+ h+=`<g class="logo"><image class="lg-day" href="rezume/assets/sc-mark.png" x="170" y="170" width="260" height="260"/><image class="lg-night" href="rezume/assets/sc-mark-light.png" x="170" y="170" width="260" height="260"/></g>`;
+ APPS.forEach((a,i)=>{const [x,y]=pts[i],below=y>C;h+=`<a href="${a.url}" class="planet" style="--i:${i};color:var(--ink)" aria-label="${a.open}"><g class="ball"><circle cx="${x}" cy="${y}" r="44" fill="${a.c}" stroke="currentColor" stroke-width="2"/><svg x="${x-26}" y="${y-26}" width="52" height="52" viewBox="0 0 36 36">${MARK[a.k]}</svg></g><text x="${x}" y="${below?y+76:y-58}" text-anchor="middle">${a.n}</text><text class="tag" x="${x}" y="${below?y+94:y-80}" text-anchor="middle">${a.tag.toLowerCase()}</text></a>`});
+ $("sky").innerHTML=h})();
+/* wiggle letters and tiles rising as they come into view */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("go","in","play");io.unobserve(e.target)}}),{threshold:.2});
+document.querySelectorAll(".wig").forEach(el=>{const t=el.textContent;el.setAttribute("aria-label",t);let k=0;el.innerHTML=t.split(" ").map(w=>`<span class="wd">${[...w].map(c=>`<span aria-hidden="true" style="--i:${k++}">${c}</span>`).join("")}</span>`).join(" ");io.observe(el)});
+document.querySelectorAll(".tile,.pv").forEach(el=>io.observe(el));
+document.addEventListener("pointerenter",e=>{const t=e.target.closest?.(".tile");if(t){const p=t.querySelector(".pv");p.classList.remove("play");void p.offsetWidth;p.classList.add("play")}},true);
+/* light or dark */
+const root=document.documentElement;try{const s=localStorage.getItem("sc-theme");if(s)root.dataset.theme=s}catch(e){}
+$("theme").onclick=()=>{const dark=root.dataset.theme?root.dataset.theme==="dark":matchMedia("(prefers-color-scheme: dark)").matches;root.dataset.theme=dark?"light":"dark";try{localStorage.setItem("sc-theme",root.dataset.theme)}catch(e){}};
+</script></body></html>
