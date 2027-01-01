@@ -24,7 +24,7 @@ a{color:var(--link)}button{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--link);outline-offset:2px}
 .wrap{max-width:1240px;margin:0 auto;padding:0 20px}
 .mono{font-family:var(--mono);font-size:13px}
-/* top bar, as in Zyllabus, busineZz and reZume */
+/* top bar */
 .top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:2px solid var(--ink)}
 .top .wrap{display:flex;align-items:center;gap:12px;min-height:64px;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:10px;margin-inline-end:auto;text-decoration:none;color:var(--ink)}
@@ -112,7 +112,7 @@ footer b{font:700 24px/1 var(--disp)}
  <div>
   <h1 class="wig-wrap"><span class="sub">2027</span><span class="wig">Your life Z-uite</span></h1>
   <div class="legend">
-   <a href="#apps"><b>Zlanner</b><span>the plan</span></a><a href="#apps"><b>Zyllabus</b><span>the courses</span></a><a href="#apps"><b>busineZz</b><span>the business</span></a><a href="#apps"><b>reZume</b><span>the work</span></a>
+   <a href="#apps"><b>Zlanner</b><span>plan</span></a><a href="#apps"><b>Zyllabus</b><span>learning</span></a><a href="#apps"><b>busineZz</b><span>ideas</span></a><a href="#apps"><b>reZume</b><span>portfolio</span></a>
   </div>
  </div>
  <div class="sky"><svg viewBox="0 0 600 600" id="sky" role="img" aria-label="The four life Z-uite apps orbiting the Studio Constellation mark"></svg></div>
@@ -132,9 +132,9 @@ const MARK={
  rezume:`<circle cx="18" cy="18" r="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"/><path d="M18 9l2.6 5.6 6 .7-4.5 4.1 1.2 6-5.3-3-5.3 3 1.2-6-4.5-4.1 6-.7z" fill="#FFD84C" stroke="#1C1A17" stroke-width="1.5" stroke-linejoin="round"/><circle cx="31" cy="11" r="2.5" fill="currentColor"/>`};
 const APPS=[
  {k:"zlanner",n:"Zlanner",tag:"The plan",when:"required",c:"#FFD84C",url:"https://marrioncruz.github.io/zlanner/#front",open:"Open Zlanner",pv:"planner",},
- {k:"zyllabus",n:"Zyllabus",tag:"The courses",when:"optional",c:"#2340C8",url:"https://marrioncruz.github.io/zyllabus/#front",open:"Open Zyllabus",pv:"course",},
- {k:"businezz",n:"busineZz",tag:"The business",when:"your pace",c:"#D93A22",url:"https://marrioncruz.github.io/businezz/#front",open:"Open busineZz",pv:"kanban",},
- {k:"rezume",n:"reZume",tag:"The work",when:"to share",c:"#D4E0BA",url:"rezume/build/",open:"Build a portfolio",pv:"stars",}];
+ {k:"zyllabus",n:"Zyllabus",tag:"Learning",when:"optional",c:"#2340C8",url:"https://marrioncruz.github.io/zyllabus/#front",open:"Open Zyllabus",pv:"course",},
+ {k:"businezz",n:"busineZz",tag:"The ideas",when:"your pace",c:"#D93A22",url:"https://marrioncruz.github.io/businezz/#front",open:"Open busineZz",pv:"kanban",},
+ {k:"rezume",n:"reZume",tag:"The portfolio",when:"to build",c:"#D4E0BA",url:"rezume/build/",open:"Build a portfolio",pv:"stars",}];
 const hash=s=>{let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(0),16777619);return h>>>0};
 const rnd=seed=>()=>((seed=Math.imul(seed^seed>>>15,seed|1)+0x6D2B79F5|0)>>>0)%10000/10000;
 function pv(kind){const r=rnd(hash(kind));let g="";
