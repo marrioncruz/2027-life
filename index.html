@@ -104,18 +104,22 @@ footer b{font:700 24px/1 var(--disp)}
 </style></head><body>
 <header class="top"><div class="wrap">
  <a class="brand" href="#top"><img class="lg-day" src="rezume/assets/sc-mark.png" alt="" width="48" height="48"><img class="lg-night" src="rezume/assets/sc-mark-light.png" alt="" width="48" height="48"><span><b>life Z-uite</b><br>by Studio Constellation</span></a>
- <nav class="tabs" aria-label="Apps"><a href="https://marrioncruz.github.io/zlanner/#front">Zlanner</a><a href="https://marrioncruz.github.io/zyllabus/#front">Zyllabus</a><a href="https://marrioncruz.github.io/businezz/#front">busineZz</a></nav>
+ <nav class="tabs" aria-label="Apps"><a href="https://marrioncruz.github.io/zlanner/#front">Zlanner</a><a href="https://marrioncruz.github.io/zyllabus/#front">Zyllabus</a><a href="https://marrioncruz.github.io/businezz/#front">busineZz</a><a href="rezume/">reZume</a></nav>
  <button class="theme" id="theme" type="button" aria-label="Switch light or dark"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
 </div></header>
 <main id="top">
 <section class="hero"><div class="wrap">
  <div>
-  <h1 class="wig-wrap"><span class="wig">Your life Z-uite</span></h1>
+  <h1 class="wig-wrap"><span class="sub">2027</span><span class="wig">Your life Z-uite</span></h1>
   <div class="legend">
    <a href="#apps"><b>Zlanner</b><span>the plan</span></a><a href="#apps"><b>Zyllabus</b><span>the courses</span></a><a href="#apps"><b>busineZz</b><span>the business</span></a><a href="#apps"><b>reZume</b><span>the work</span></a>
   </div>
  </div>
  <div class="sky"><svg viewBox="0 0 600 600" id="sky" role="img" aria-label="The four life Z-uite apps orbiting the Studio Constellation mark"></svg></div>
+</div></section>
+<section class="band" id="apps"><div class="wrap">
+ <div class="head"><div><h2 class="wig">The apps</h2><p>Zlanner is required. Zyllabus is optional, at your own pace. busineZz and reZume move when you do.</p></div></div>
+ <div class="grid" id="grid"></div>
 </div></section>
 </main>
 <footer><div class="wrap"><img class="lg-day" src="rezume/assets/sc-mark.png" alt="" width="56" height="56"><img class="lg-night" src="rezume/assets/sc-mark-light.png" alt="" width="56" height="56"><b>The life Z-uite by Studio Constellation</b></div></footer>
@@ -130,7 +134,7 @@ const APPS=[
  {k:"zlanner",n:"Zlanner",tag:"The plan",when:"required",c:"#FFD84C",url:"https://marrioncruz.github.io/zlanner/#front",open:"Open Zlanner",pv:"planner",x:"Fifteen 2027 goals, each with an outcome, four milestones and a step every month, plus the road to 2029 and 2031."},
  {k:"zyllabus",n:"Zyllabus",tag:"The courses",when:"optional",c:"#2340C8",url:"https://marrioncruz.github.io/zyllabus/#front",open:"Open Zyllabus",pv:"course",x:"Nine courses that turn what you love into skills, with a project at the end of each."},
  {k:"businezz",n:"busineZz",tag:"The business",when:"your pace",c:"#D93A22",url:"https://marrioncruz.github.io/businezz/#front",open:"Open busineZz",pv:"kanban",x:"Business outcomes for 2027, 2029 and 2031, and each business onboarded in eight steps, from idea to launch."},
- {k:"rezume",n:"reZume",tag:"The work",when:"to share",c:"#D4E0BA",url:"rezume/build/",open:"Build a portfolio",pv:"stars",x:"A portfolio builder: add the work, pick a look, and get a constellation portfolio ready to put online. ",}];
+ {k:"rezume",n:"reZume",tag:"The work",when:"to share",c:"#D4E0BA",url:"rezume/build/",open:"Build a portfolio",pv:"stars",x:"A portfolio builder: add the work, pick a look, and get a constellation portfolio ready to put online.",}];
 const hash=s=>{let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(0),16777619);return h>>>0};
 const rnd=seed=>()=>((seed=Math.imul(seed^seed>>>15,seed|1)+0x6D2B79F5|0)>>>0)%10000/10000;
 function pv(kind){const r=rnd(hash(kind));let g="";
@@ -139,7 +143,6 @@ function pv(kind){const r=rnd(hash(kind));let g="";
  if(kind==="kanban"){for(let c=0;c<3;c++){g+=`<rect x="${10+c*62}" y="10" width="56" height="100" rx="6" class="f-bg" stroke="currentColor" style="color:var(--ink)"/>`;for(let i=0;i<3-c;i++)g+=`<rect x="${16+c*62}" y="${32+i*24}" width="44" height="18" rx="4" class="f-ink a-pop" opacity=".8" style="--d:${c*3+i}"/>`}g+=`<rect x="16" y="16" width="44" height="12" rx="3" class="f-path a-slide" style="--to:124px"/>`}
  if(kind==="stars"){const p=[[40,80],[70,40],[108,62],[140,28],[168,70],[120,96]];g+=`<path d="M${p.map(q=>q.join(" ")).join(" L")}" class="s-path a-draw" stroke-width="2.4" style="--len:420;--d:2"/>`;p.forEach((q,i)=>g+=`<path d="M${q[0]} ${q[1]-9}l2.5 6.5 6.5 2.5-6.5 2.5-2.5 6.5-2.5-6.5-6.5-2.5 6.5-2.5z" class="${i==3?"f-path":"f-sun"} a-pop" stroke="currentColor" stroke-width="1.4" style="--d:${i};color:var(--ink)"/>`)}
  return `<svg viewBox="0 0 200 120" aria-hidden="true">${g}</svg>`}
-if($("grid"))
 $("grid").innerHTML=APPS.map((a,i)=>`<article class="tile" style="--c:${a.c};--i:${i}"><div class="bar"><i></i>${a.tag}<em>${a.when}</em></div><div class="pv">${pv(a.pv)}</div><div class="body"><h3><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">${MARK[a.k]}</svg>${a.n}</h3><p>${a.x}</p><div class="go"><a class="btn primary" href="${a.url}">${a.open}</a>${a.more?`<a class="btn" href="${a.more[0]}">${a.more[1]}</a>`:""}</div></div></article>`).join("");
 /* sky: the four apps orbit the studio mark */
 (function(){const C=300;let h=`<g class="spin"><circle cx="300" cy="300" r="205" class="orbit"/></g>`;
