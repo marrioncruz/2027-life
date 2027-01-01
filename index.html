@@ -131,10 +131,10 @@ const MARK={
  businezz:`<circle cx="18" cy="18" r="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"/><rect x="10" y="10" width="16" height="16" rx="3" fill="#FFD84C" stroke="#1C1A17" stroke-width="1.5"/><path d="M14 14h8l-8 8h8" fill="none" stroke="#1C1A17" stroke-width="1.8" stroke-linejoin="round"/><circle cx="31" cy="11" r="2.5" fill="currentColor"/>`,
  rezume:`<circle cx="18" cy="18" r="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"/><path d="M18 9l2.6 5.6 6 .7-4.5 4.1 1.2 6-5.3-3-5.3 3 1.2-6-4.5-4.1 6-.7z" fill="#FFD84C" stroke="#1C1A17" stroke-width="1.5" stroke-linejoin="round"/><circle cx="31" cy="11" r="2.5" fill="currentColor"/>`};
 const APPS=[
- {k:"zlanner",n:"Zlanner",tag:"The plan",when:"required",c:"#FFD84C",url:"https://marrioncruz.github.io/zlanner/#front",open:"Open Zlanner",pv:"planner",x:"Fifteen 2027 goals, each with an outcome, four milestones and a step every month, plus the road to 2029 and 2031."},
- {k:"zyllabus",n:"Zyllabus",tag:"The courses",when:"optional",c:"#2340C8",url:"https://marrioncruz.github.io/zyllabus/#front",open:"Open Zyllabus",pv:"course",x:"Nine courses that turn what you love into skills, with a project at the end of each."},
- {k:"businezz",n:"busineZz",tag:"The business",when:"your pace",c:"#D93A22",url:"https://marrioncruz.github.io/businezz/#front",open:"Open busineZz",pv:"kanban",x:"Business outcomes for 2027, 2029 and 2031, and each business onboarded in eight steps, from idea to launch."},
- {k:"rezume",n:"reZume",tag:"The work",when:"to share",c:"#D4E0BA",url:"rezume/build/",open:"Build a portfolio",pv:"stars",x:"A portfolio builder: add the work, pick a look, and get a constellation portfolio ready to put online.",}];
+ {k:"zlanner",n:"Zlanner",tag:"The plan",when:"required",c:"#FFD84C",url:"https://marrioncruz.github.io/zlanner/#front",open:"Open Zlanner",pv:"planner",},
+ {k:"zyllabus",n:"Zyllabus",tag:"The courses",when:"optional",c:"#2340C8",url:"https://marrioncruz.github.io/zyllabus/#front",open:"Open Zyllabus",pv:"course",},
+ {k:"businezz",n:"busineZz",tag:"The business",when:"your pace",c:"#D93A22",url:"https://marrioncruz.github.io/businezz/#front",open:"Open busineZz",pv:"kanban",},
+ {k:"rezume",n:"reZume",tag:"The work",when:"to share",c:"#D4E0BA",url:"rezume/build/",open:"Build a portfolio",pv:"stars",}];
 const hash=s=>{let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(0),16777619);return h>>>0};
 const rnd=seed=>()=>((seed=Math.imul(seed^seed>>>15,seed|1)+0x6D2B79F5|0)>>>0)%10000/10000;
 function pv(kind){const r=rnd(hash(kind));let g="";
